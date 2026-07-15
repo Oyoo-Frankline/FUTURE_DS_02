@@ -128,21 +128,6 @@ Based on the findings, the following recommendations are proposed:
 4. Improve onboarding during the first year.
 5. Develop targeted retention campaigns for high-risk customers.
 
-# Repository Structure
-
-FUTURE_DS_02
-│
-├── Dashboard
-│   ├── Customer_Churn_Analysis.pbix
-│   └── Dashboard.png
-│
-├── Dataset
-│   └── Telco-Customer-Churn.csv
-│
-├── Report
-│   └── Customer_Retention_and_Churn_Analysis_Report.pdf
-│
-└── README.md
 
 # Skills Demonstrated
 
